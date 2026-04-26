@@ -10,10 +10,6 @@ excerpt: "Desktop app for EMA-focused speech production analysis: synchronized a
 
 SPAN supports exploratory data analysis, manual and semi-automatic annotation, and template-based gesture alignment using Dynamic Time Warping (DTW). The tool is built to facilitate research on speech motor control, articulatory phonology, and speech perception–production links, while remaining flexible enough for teaching, demonstrations, and method development.
 
-<p align="center">
-  <img src="/images/span_demo.gif" alt="SPAN demo" width="700">
-</p>
-
 ## Highlights
 - Synchronized waveform / spectrogram / EMA trajectories with shared cursor
 - Gesture & landmark annotation workflows
