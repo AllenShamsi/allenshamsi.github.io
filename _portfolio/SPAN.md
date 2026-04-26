@@ -21,8 +21,7 @@ SPAN supports exploratory data analysis, manual and semi-automatic annotation, a
 - 3D sensor visualization for articulator motion inspection
 
 ## Links
-- GitHub repo: TBD
-- Demo data (optional): TBD
+- GitHub repo: https://github.com/AllenShamsi/SPAN
 
 ## Status
 SPAN is under active development. 
