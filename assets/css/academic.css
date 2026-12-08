@@ -21,7 +21,7 @@ h3 { font-size: 1.0625rem; margin: 1.4rem 0 .35rem; }
 p { margin: 0 0 1rem; }
 ul { padding-left: 1.3rem; }
 li { margin-bottom: .5rem; }
-.portrait { display: block; width: 120px; max-width: 100%; height: auto; margin: 0 auto 1.75rem; border-radius: 2px; }
+.portrait { display: block; width: 220px; max-width: 100%; height: auto; margin: 0 auto 1.75rem; border-radius: 2px; }
 .academic-links { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .45rem 1.3rem; margin-top: 1.75rem; }
 .publication-list { list-style: none; padding: 0; }
 .publication-list li { margin-bottom: 1.65rem; }

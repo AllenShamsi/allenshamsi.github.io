@@ -9,8 +9,6 @@ My research examines relationships between speech perception, linguistic represe
 
 *Perceptual Training, Speech Motor Learning, and Generalization in Non-Native Consonant Cluster Production* investigates how perceptual training relates to learning non-native speech motor sequences. The work uses articulatory and acoustic methods to study learning and generalization. I completed this dissertation at the University of Florida under the supervision of Dr. Ratree Wayland. Official PhD conferral is pending.
 
-This dissertation research was supported by the [National Science Foundation, Award No. 2518936](https://www.nsf.gov/awardsearch/show-award?AWD_ID=2518936).
-
 ## Research themes and methods
 
 I am interested in speech planning and motor control, articulatory coordination, and the acquisition and perception of unfamiliar sound patterns. My work draws on electromagnetic articulography (Carstens AG501), acoustic analysis, electroglottography, and speech-perception experiments. Analysis and experimental tools include Praat, R, Python, MATLAB, and PsychoPy.
@@ -30,3 +28,15 @@ Its workflows include waveform and spectrogram inspection, gesture and landmark 
 <img src="{{ '/images/span_demo.gif' | relative_url }}" alt="SPAN demonstration showing speech production analysis tools" width="864" height="864" style="max-width: 100%; height: auto;">
 
 SPAN demonstration using the existing public demonstration material.
+
+## Funding and Honors
+
+- [National Science Foundation Doctoral Dissertation Research Award No. 2518936](https://www.nsf.gov/awardsearch/show-award?AWD_ID=2518936), supporting the dissertation research.
+- CLAS Dissertation Fellowship, 2025.
+- Casagrande Memorial Scholarship, 2025.
+
+## Academic Service
+
+- Ad hoc reviewer, Journal of Phonetics, 2026–present.
+- Abstract reviewer, Florida Linguistics Yearly Meeting, 2025.
+- Conference organization assistant, Florida Linguistics Yearly Meeting, 2025.

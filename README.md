@@ -1,7 +1,7 @@
 # Allen Shamsi — academic website
 
-A small, static Jekyll website with five main navigation items: About, Research,
-Publications, Teaching, and the academic CV PDF.
+A small, static Jekyll website with four main navigation items: About, Research,
+Publications, and Teaching.
 
 ## Local development
 
@@ -27,14 +27,13 @@ external font service, or permanent sidebar.
 - `_pages/about.md`: biography, research interests, and professional links.
 - `_pages/research.md`: research themes, dissertation, methods, and SPAN.
 - `_data/publications.yml`: published or formally accepted scholarly articles,
-  newest first. Keep conference presentations and unpublished work in the CV.
+  newest first. Do not add conference presentations or unpublished manuscripts.
 - `_pages/teaching.html`: established teaching experience.
-- `_data/navigation.yml`: the five-item main navigation.
+- `_data/navigation.yml`: the four-item main navigation.
 - `_layouts/academic.html` and `assets/css/academic.css`: the active layout/style.
-- `files/CV_Allen Shamsi.pdf`: the actual academic CV; replace only after review.
 
-Legacy CV, portfolio, and talks URLs redirect to the corresponding current
-content. The original 2022 publication record remains available at its existing
+The academic CV PDF, CV/resume routes and aliases, and legacy talks redirect
+are retired and must return HTTP 404. Portfolio URLs redirect to Research. The original 2022 publication record remains available at its existing
 URL. Unused theme files remain in source; the active layout does not load them.
 Do not add private audit reports, personal records, or unapproved research data
 to the public source or generated site.

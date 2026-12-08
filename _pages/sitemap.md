@@ -7,4 +7,3 @@ title: Sitemap
 - [Research]({{ '/research/' | relative_url }})
 - [Publications]({{ '/publications/' | relative_url }})
 - [Teaching]({{ '/teaching/' | relative_url }})
-- [CV (PDF)]({{ '/files/CV_Allen%20Shamsi.pdf' | relative_url }})
