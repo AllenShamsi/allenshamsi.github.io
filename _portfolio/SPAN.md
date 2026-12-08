@@ -2,6 +2,8 @@
 title: "SPAN (Speech Production Analysis Navigator)"
 collection: portfolio
 permalink: /portfolio/span/
+redirect_to: /research/#span
+sitemap: false
 excerpt: "Desktop app for EMA-focused speech production analysis: synchronized audio/kinematics views, gesture annotation, and DTW-based alignment."
 ---
 

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
+  <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
+</head>
+<body>
+  <div class="site-wrap">
+    <header class="site-header">
+      <p class="site-name"><a href="{{ '/' | relative_url }}">{{ site.name }}</a></p>
+      <p class="academic-title">{{ site.description }}</p>
+      <nav aria-label="Main navigation">
+        {% for item in site.data.navigation.main %}
+        <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+        {% endfor %}
+      </nav>
+    </header>
+    <main id="main">
+      {% if page.portrait %}
+      <img class="portrait" src="{{ '/images/profile.png' | relative_url }}" width="120" height="160" alt="Allen Shamsi">
+      {% endif %}
+      <h1>{{ page.title }}</h1>
+      {{ content }}
+      {% if page.citation %}
+      <p class="citation">{{ page.citation }}</p>
+      {% if page.paperurl %}<p><a href="{{ page.paperurl }}">DOI / publisher</a></p>{% endif %}
+      {% endif %}
+      {% if page.academic_links %}
+      <ul class="academic-links" aria-label="Academic profiles and contact">
+        <li><a href="mailto:{{ site.author.email }}">Email</a></li>
+        <li><a href="{{ site.author.googlescholar | escape }}">Google Scholar</a></li>
+        <li><a href="{{ site.author.orcid }}">ORCID</a></li>
+        <li><a href="{{ site.author.github }}">GitHub</a></li>
+      </ul>
+      {% endif %}
+    </main>
+    <footer class="site-footer">
+      <p>© {{ site.time | date: '%Y' }} {{ site.name }}.</p>
+      <p>Built with <a href="https://jekyllrb.com/">Jekyll</a>. Adapted from <a href="https://academicpages.github.io/">Academic Pages</a> and <a href="https://mmistakes.github.io/minimal-mistakes/">Minimal Mistakes</a>. <a href="{{ '/files/theme-license.txt' | relative_url }}">Theme license</a>.</p>
+    </footer>
+  </div>
+</body>
+</html>
