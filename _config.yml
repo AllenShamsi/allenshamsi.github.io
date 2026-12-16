@@ -1,7 +1,7 @@
 # Minimal academic site, built with GitHub Pages-compatible Jekyll plugins.
 locale: en-US
-title: Allen Shamsi
-name: Allen Shamsi
+title: Allen Shamsi, Ph.D.
+name: Allen Shamsi, Ph.D.
 description: Linguist and speech scientist
 url: https://allenshamsi.github.io
 baseurl: ""
@@ -14,7 +14,7 @@ incremental: false
 
 # Professional contact and identity; no analytics or comments are enabled.
 author:
-  name: Allen Shamsi
+  name: Allen Shamsi, Ph.D.
   avatar: profile.png
   email: allen.shamsi@gmail.com
   googlescholar: https://scholar.google.com/citations?user=kwsjedEAAAAJ&hl=en&oi=ao
