@@ -7,7 +7,7 @@ My research examines relationships between speech perception, linguistic represe
 
 ## Dissertation research
 
-*Perceptual Training, Speech Motor Learning, and Generalization in Non-Native Consonant Cluster Production* investigates how perceptual training relates to learning non-native speech motor sequences. The work uses articulatory and acoustic methods to study learning and generalization. I completed this dissertation at the University of Florida under the supervision of Dr. Ratree Wayland. Official PhD conferral is pending.
+*Perceptual Training, Speech Motor Learning, and Generalization in Non-Native Consonant Cluster Production* investigates how perceptual training relates to learning non-native speech motor sequences. The work uses articulatory and acoustic methods to study learning and generalization. I completed this dissertation at the University of Florida under the supervision of Dr. Ratree Wayland and received my Ph.D. in Linguistics in December 2026.
 
 ## Research themes and methods
 
